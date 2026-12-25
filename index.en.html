@@ -38,10 +38,7 @@
   }
   </script>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=Inter:wght@300;400;500;600&family=Share+Tech&family=Caveat:wght@400;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=Inter:wght@300;400;500;600&family=Share+Tech&family=Caveat:wght@400;600;700&display=swap" /></noscript>
+  <link rel="stylesheet" href="fonts/fonts.css" />
   <style>
 
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -742,46 +739,6 @@
       *,.fade-in,.timeline-item { transition:none !important; animation:none !important; }
     }
 
-    /* COOKIE BANNER */
-    .cookie-banner {
-      position: fixed;
-      bottom: 0; left: 0; right: 0;
-      z-index: 9999;
-      background: rgba(0,0,0,.92);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      border-top: 1px solid var(--line);
-      padding: 14px 20px;
-      display: flex;
-      align-items: center;
-      gap: 16px;
-      flex-wrap: wrap;
-    }
-    .cookie-banner p {
-      flex: 1;
-      font-size: .82rem;
-      color: var(--text-mid);
-      line-height: 1.55;
-      margin: 0;
-    }
-    #openPolicyBannerBtn { background:none; border:none; padding:0; font:inherit; color: var(--gold); text-decoration: underline; cursor: pointer; }
-    .cookie-btn {
-      flex-shrink: 0;
-      appearance: none;
-      border: 1px solid var(--gold);
-      background: transparent;
-      color: var(--gold);
-      font-family: var(--font-mono);
-      font-size: .68rem;
-      letter-spacing: .08em;
-      text-transform: uppercase;
-      padding: 8px 18px;
-      border-radius: 999px;
-      cursor: pointer;
-      transition: background .2s;
-    }
-    .cookie-btn:hover { background: rgba(214,184,90,.1); }
-
     /* POLICY MODAL */
     .policy-modal {
       display: none;
@@ -851,7 +808,6 @@
     .policy-inner a { color: var(--gold); text-decoration: underline; }
     @media (max-width: 600px) {
       .policy-inner { padding: 28px 18px 24px; }
-      .cookie-banner { gap: 12px; }
     }
 
     /* 911 TRANSCRIPT TOGGLE */
@@ -2289,7 +2245,7 @@
   <div class="footer-bottom">
     <div class="container">
       © 2026 · Artur Random · <a href="https://fips.ru/EGD/8620875a-5674-455f-ba50-d2abdeb0947a" target="_blank" rel="noopener" style="color:var(--text-dim);text-decoration:none;border-bottom:1px solid rgba(255,255,255,.15);">Computer program registered with Rospatent, certificate No. 2026694310</a> · Case 2009-04415 ·
-      <span style="color:var(--text-faint);font-size:.82em;">Updated: 6 November 2026</span>
+      <span style="color:var(--text-faint);font-size:.82em;">Updated: 25 December 2026</span>
       <span class="footer-counter-block">
         <span class="footer-counter-item">
           <span class="footer-counter-label">since his death</span>
@@ -2312,12 +2268,6 @@
   </div>
 </footer>
 
-<!-- COOKIE BANNER -->
-<div class="cookie-banner" id="cookieBanner">
-  <p>This site uses no visit counters and no cookies. GitHub Pages hosting logs the visitor’s IP address for security purposes, and fonts are loaded from Google servers. Details are in our <button type="button" id="openPolicyBannerBtn">Privacy Policy</button>.</p>
-  <button class="cookie-btn" id="cookieAcceptBtn" type="button">Got it</button>
-</div>
-
 <!-- POLICY MODAL -->
 <div class="policy-modal" id="policyModal" role="dialog" aria-modal="true" aria-labelledby="policyTitle">
   <div class="policy-inner">
@@ -2326,18 +2276,15 @@
     <h3>1. About the Project</h3>
     <p>This memorial documentary project is created and maintained by the author under the pseudonym Artur Random.</p>
     <h3>2. What Data the Site Itself Processes</h3>
-    <p>The site uses no visit counters, analytics or advertising networks and sets no cookies. There are no registration or feedback forms.</p>
-    <p>Your browser’s local storage (localStorage) keeps only a mark that you have closed the notice at the bottom of the page. It is not sent to any server and does not identify you.</p>
+    <p>The site uses no visit counters, analytics or advertising networks, sets no cookies and stores nothing in your browser. Fonts are kept with the site and are not loaded from third-party servers. There are no registration or feedback forms.</p>
     <p>If you email the author, your address and message are used only to reply.</p>
     <h3>3. GitHub Pages Hosting</h3>
     <p>The site is hosted on GitHub Pages. When you visit it, GitHub logs and stores your IP address for security purposes, even if you have no GitHub account. This data is processed by GitHub (GitHub, Inc., USA, and GitHub B.V., the Netherlands). It may be stored and processed in the United States and other countries. The author of the site has no access to these logs.</p>
     <p>Details: <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection" target="_blank" rel="noopener">data collection on GitHub Pages</a> and the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub Privacy Statement</a>. Requests about your data can be sent to privacy@github.com.</p>
-    <h3>4. Google Fonts</h3>
-    <p>Fonts are loaded from Google servers. In doing so, Google receives your IP address, the address of the requested file and technical headers, including browser details and the address of the site making the request. Google Fonts sets no cookies. More: <a href="https://developers.google.com/fonts/faq/privacy" target="_blank" rel="noopener">Google Fonts privacy and data collection</a>.</p>
-    <h3>5. Browser Settings and Consent</h3>
-    <p>You may clear the site’s data in your browser settings at any time. This will not affect the availability of the content. Sites reached through external links process data under their own rules.</p>
+    <h3>4. External Links and Consent</h3>
+    <p>Sites reached through external links process data under their own rules.</p>
     <p>This policy takes into account Russian Federal Law No. 152-FZ of July 27, 2006, “On Personal Data.” By continuing to use the site, the visitor expresses agreement with it.</p>
-    <h3>6. Copyright and Registration</h3>
+    <h3>5. Copyright and Registration</h3>
     <p>The source code, structure and interface of this site are registered as the computer program “MJ: ещё не всё...” (Rospatent certificate No. 2026694310 of 05.11.2026). Rights to quoted documents, photographs, transcripts and third-party materials belong to their respective rights holders.</p>
   </div>
 </div>
@@ -2620,25 +2567,6 @@
       document.body.classList.add('home-active');
       var first = document.querySelector('.nav-tabs a[data-tab="home"]');
       if (first) first.classList.add('active');
-    }
-
-    /* COOKIE BANNER */
-    var cookieBanner = document.getElementById('cookieBanner');
-    if (cookieBanner) {
-      if (localStorage.getItem('cookieAccepted')) {
-        cookieBanner.style.display = 'none';
-      }
-      var acceptBtn = document.getElementById('cookieAcceptBtn');
-      if (acceptBtn) {
-        acceptBtn.addEventListener('click', function() {
-          localStorage.setItem('cookieAccepted', '1');
-          cookieBanner.style.display = 'none';
-        });
-      }
-      var bannerPolicyLink = document.getElementById('openPolicyBannerBtn');
-      if (bannerPolicyLink) {
-        bannerPolicyLink.addEventListener('click', openPolicy);
-      }
     }
   });
 
